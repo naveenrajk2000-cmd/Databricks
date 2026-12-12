@@ -1,0 +1,35 @@
+{
+  "id": "43f12f38-c471-4e0d-a875-ca8a5132e74b",
+  "pipeline_type": "WORKSPACE",
+  "name": "pl-etl-gizmobox-lakehouse",
+  "libraries": [
+    {
+      "notebook": {
+        "path": "/Workspace/Users/n2013055@gmail.com/databricks-course/unity-catalog/lakeflow_spark_declarative_pipelines/02.Process Customers Data"
+      }
+    },
+    {
+      "notebook": {
+        "path": "/Workspace/Users/n2013055@gmail.com/databricks-course/unity-catalog/lakeflow_spark_declarative_pipelines/03.Process Addresses data"
+      }
+    },
+    {
+      "notebook": {
+        "path": "/Workspace/Users/n2013055@gmail.com/databricks-course/unity-catalog/lakeflow_spark_declarative_pipelines/04.Process Orders Data"
+      }
+    },
+    {
+      "notebook": {
+        "path": "/Workspace/Users/n2013055@gmail.com/databricks-course/unity-catalog/lakeflow_spark_declarative_pipelines/05.Create Customer Order Summary"
+      }
+    }
+  ],
+  "schema": "lakehouse",
+  "continuous": false,
+  "development": false,
+  "photon": true,
+  "channel": "CURRENT",
+  "catalog": "gizmobox",
+  "serverless": true,
+  "root_path": "/Workspace/Users/n2013055@gmail.com/pl-etl-gizmobox-lakehouse"
+}
